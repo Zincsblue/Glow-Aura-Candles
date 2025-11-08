@@ -1,0 +1,72 @@
+// products.js — product list for Glow Aura Candles
+// Each product: { id, name, price, desc, image }
+// Replace image paths with your local images or remote URLs as needed.
+
+const products = [
+  {id:1, name:"Amber Glow — Soy Candle (180g)", price:1499, desc:"Warm amber with vanilla & cedar", image:"images/image (1).png"},
+  {id:2, name:"Vanilla Cozy — Jar Candle (220g)", price:1299, desc:"Creamy vanilla with soft musk", image:"images/image (2).png"},
+  {id:3, name:"Citrus Burst — Lemon & Sage", price:1199, desc:"Fresh citrus with herbal sage notes", image:"images/image (3).png"},
+  {id:4, name:"Woodland — Cedar & Pine", price:1599, desc:"Earthy wood blend for cozy nights", image:"images/image (4).png"},
+  {id:5, name:"Rosewood — Floral Blend", price:1399, desc:"Delicate rose with warm base notes", image:"images/image (5).png"},
+  {id:6, name:"Midnight Oud — Lux", price:1999, desc:"Deep oud with amber and spice", image:"images/image (6).png"},
+  {id:7, name:"Ocean Mist — Clean", price:1199, desc:"Marine freshness and linen accord", image:"https://i.pinimg.com/1200x/a7/da/e3/a7dae3187d2f289e58e1633e085c6158.jpg"},
+  {id:8, name:"Spiced Chai — Warm", price:1299, desc:"Chai spices with sweet vanilla", image:"https://i.pinimg.com/736x/8b/68/97/8b6897d6eca421e99c89df2bc8faf86f.jpg"},
+  {id:9, name:"Lavender Dream — Relax", price:1099, desc:"French lavender & calming notes", image:"https://i.pinimg.com/736x/23/a6/47/23a64748b51b92c4d6cd43e48c3b878b.jpg"},
+  {id:10, name:"Coconut Grove — Tropical", price:1299, desc:"Coconut, palm and warm sugar", image:"https://i.pinimg.com/1200x/da/09/95/da09950e32a222fc591e3fe45240f6ca.jpg"},
+  {id:11, name:"Sandalwood Luxe", price:1599, desc:"Creamy sandalwood blend", image:"https://i.pinimg.com/1200x/be/89/17/be89171e9d9a8ede3f6573ae9609ad21.jpg"},
+  {id:12, name:"Garden Mint — Fresh", price:1099, desc:"Refreshing mint with green leaves", image:"https://i.pinimg.com/1200x/8b/29/ce/8b29ce84f5b80c1069983fcd1fd3e361.jpg"},
+  {id:13, name:"Sunrise Citrus", price:1199, desc:"Grapefruit & orange blossom", image:"assets/images/candle13.jpg"},
+  {id:14, name:"Honey Amber", price:1399, desc:"Sweet honey with warm amber base", image:"assets/images/candle14.jpg"},
+  {id:15, name:"Eucalyptus Breeze", price:1299, desc:"Eucalyptus & cooling menthol", image:"assets/images/candle15.jpg"},
+  {id:16, name:"Fig & Olive", price:1599, desc:"Mediterranean fig with olive leaf", image:"assets/images/candle16.jpg"},
+  {id:17, name:"Cardamom Nights", price:1499, desc:"Spicy cardamom and warm clove", image:"assets/images/candle17.jpg"},
+  {id:18, name:"Pear & Amber", price:1299, desc:"Juicy pear with amber finish", image:"assets/images/candle18.jpg"},
+  {id:19, name:"Cinnamon Stick", price:1099, desc:"Classic cinnamon spice", image:"assets/images/candle19.jpg"},
+  {id:20, name:"Jasmine Whisper", price:1499, desc:"Soft jasmine & white floral notes", image:"assets/images/candle20.jpg"},
+  {id:21, name:"Bergamot Breeze", price:1199, desc:"Citrus bergamot with light musk", image:"assets/images/candle1.jpg"},
+  {id:22, name:"Amber & Tobacco", price:1699, desc:"Warm tobacco with amber", image:"assets/images/candle2.jpg"},
+  {id:23, name:"Rose & Oud", price:1799, desc:"Luxurious rose with oud", image:"assets/images/candle3.jpg"},
+  {id:24, name:"Linen & Cotton", price:999, desc:"Clean linen and soft cotton", image:"assets/images/candle4.jpg"},
+  {id:25, name:"Black Currant", price:1299, desc:"Sweet tart berries", image:"assets/images/candle5.jpg"},
+  {id:26, name:"Vanilla Bean Luxe", price:1399, desc:"Rich vanilla pod aroma", image:"assets/images/candle6.jpg"},
+  {id:27, name:"Autumn Leaves", price:1199, desc:"Maple and crisp leaves", image:"assets/images/candle7.jpg"},
+  {id:28, name:"Cedar & Smoke", price:1499, desc:"Smoky cedar wood", image:"assets/images/candle8.jpg"},
+  {id:29, name:"Peony Blush", price:1299, desc:"Soft peony with green notes", image:"assets/images/candle9.jpg"},
+  {id:30, name:"Saffron & Rose", price:1899, desc:"Exotic saffron with rose", image:"assets/images/candle10.jpg"},
+  {id:31, name:"Pear & Fig", price:1399, desc:"Sweet fig and ripe pear", image:"assets/images/candle11.jpg"},
+  {id:32, name:"Cedar Vanilla", price:1499, desc:"Vanilla wrapped in cedar", image:"assets/images/candle12.jpg"},
+  {id:33, name:"Green Tea & Lemongrass", price:1199, desc:"Calming green tea with lemongrass", image:"assets/images/candle13.jpg"},
+  {id:34, name:"Rosemary & Thyme", price:1099, desc:"Herbal kitchen garden blend", image:"assets/images/candle14.jpg"},
+  {id:35, name:"Amber Woods", price:1599, desc:"Amber with deep woods", image:"assets/images/candle15.jpg"},
+  {id:36, name:"Maple & Smoke", price:1299, desc:"Sweet maple with a smoky finish", image:"assets/images/candle16.jpg"},
+  {id:37, name:"Citrus & Basil", price:1199, desc:"Bright citrus with green basil", image:"assets/images/candle17.jpg"},
+  {id:38, name:"Sweet Tobacco", price:1499, desc:"Smooth tobacco and caramel", image:"assets/images/candle18.jpg"},
+  {id:39, name:"Cedar Breeze", price:1399, desc:"Clean cedar and soft musk", image:"assets/images/candle19.jpg"},
+  {id:40, name:"Soft Linen", price:999, desc:"Fresh folded linen scent", image:"assets/images/candle20.jpg"},
+  {id:41, name:"Coconut Sugar", price:1299, desc:"Warm sugar and coconut", image:"assets/images/candle1.jpg"},
+  {id:42, name:"Spiced Orange", price:1199, desc:"Orange peel with cloves", image:"assets/images/candle2.jpg"},
+  {id:43, name:"Firewood", price:1599, desc:"Crackling firewood aroma", image:"assets/images/candle3.jpg"},
+  {id:44, name:"Lotus Bloom", price:1499, desc:"Delicate lotus and water notes", image:"assets/images/candle4.jpg"},
+  {id:45, name:"Wood & Resin", price:1699, desc:"Rich resinous wood", image:"assets/images/candle5.jpg"},
+  {id:46, name:"Moss & Oak", price:1399, desc:"Earthy moss with oak", image:"assets/images/candle6.jpg"},
+  {id:47, name:"Black Pepper & Vetiver", price:1599, desc:"Spicy black pepper and vetiver", image:"assets/images/candle7.jpg"},
+  {id:48, name:"Citrus Grove", price:1199, desc:"Bright citrus orchard", image:"assets/images/candle8.jpg"},
+  {id:49, name:"Blueberry Pie", price:1299, desc:"Baked blueberry dessert notes", image:"assets/images/candle9.jpg"},
+  {id:50, name:"Sage & Driftwood", price:1499, desc:"Coastal sage and dry driftwood", image:"assets/images/candle10.jpg"},
+  {id:51, name:"Amber Vanilla Trio", price:3999, desc:"Set of 3 small amber vanilla candles", image:"assets/images/candle11.jpg"},
+  {id:52, name:"Spa Trio — Lavender", price:3499, desc:"Set of 3 calming spa scents", image:"assets/images/candle12.jpg"},
+  {id:53, name:"Gift Set — Cozy Nights", price:4999, desc:"Curated gift box with 4 candles", image:"assets/images/candle13.jpg"},
+  {id:54, name:"Limited Edition — Oud", price:2499, desc:"Limited run oud blend", image:"assets/images/candle14.jpg"},
+  {id:55, name:"Hand-poured Mini", price:699, desc:"Small hand-poured sample candle", image:"assets/images/candle15.jpg"},
+  {id:56, name:"Luxury Travel Tin", price:899, desc:"Travel-sized tin candle", image:"assets/images/candle16.jpg"},
+  {id:57, name:"Holiday Spice Set", price:2699, desc:"Three festive spice candles", image:"assets/images/candle17.jpg"},
+  {id:58, name:"Bergamot & Sage", price:1299, desc:"Citrus bergamot with sage", image:"assets/images/candle18.jpg"},
+  {id:59, name:"Cedar & Fig Duo", price:2199, desc:"Two candles: cedar & fig", image:"assets/images/candle19.jpg"},
+  {id:60, name:"Signature Glow Jar", price:1899, desc:"Our signature long-burn jar candle", image:"assets/images/candle20.jpg"}
+];
+
+// If you prefer programmatic generation instead of explicit list, here's an option:
+// for (let i = 21; i <= 60; i++) {
+//   products.push({id:i, name:`Glow Candle ${i}`, price:999+((i%6)*100), desc:`Signature scent ${i}`, image:`assets/images/candle${(i%20)+1}.jpg`});
+//}
+

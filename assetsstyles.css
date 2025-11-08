@@ -1,0 +1,89 @@
+:root{
+  --light-brown: #f5efe7;
+  --soft-brown: #d6c0a4;
+  --dark-brown: #6b4f3a;
+  --muted: #7b6a5b;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  background:var(--light-brown);
+  color:var(--dark-brown);
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+/* NAVBAR */
+.navbar{
+  padding:1rem 0;
+}
+.navbar-brand{
+  font-weight:700;
+  color:var(--dark-brown)!important;
+  font-size:1.25rem;
+  letter-spacing:0.4px;
+}
+.navbar .nav-link{
+  color:var(--muted);
+  margin-left:0.25rem;
+  margin-right:0.25rem;
+}
+.navbar .nav-link.active{
+  color:var(--dark-brown);
+  font-weight:600;
+}
+
+/* BG */
+.bg-light-brown{
+  background:linear-gradient(180deg,var(--light-brown),#f2e9df)!important;
+}
+
+/* HERO */
+.hero{
+  background:linear-gradient(90deg, rgba(214,192,164,0.08), rgba(214,192,164,0.04));
+  padding:4.5rem 0;
+  text-align:center;
+}
+.hero .display-5{
+  color:var(--dark-brown);
+  font-weight:700;
+  margin-bottom:0.75rem;
+}
+.hero .lead{color:var(--muted)}
+
+/* BUTTONS */
+.btn-primary{
+  background:var(--dark-brown);
+  border:0;
+  box-shadow:0 8px 20px rgba(107,79,58,0.08);
+}
+.btn-outline-dark{
+  color:var(--dark-brown);
+  border-color:var(--dark-brown);
+}
+
+/* CARDS & IMAGES */
+.card{border:0;border-radius:12px;overflow:hidden}
+.card img{display:block}
+.deal-card img{height:260px;object-fit:cover}
+.product-card img{height:230px;object-fit:cover}
+.card-body{padding:1rem}
+.shadow-sm{box-shadow:0 6px 18px rgba(107,79,58,0.08)}
+
+/* PRODUCT GRID */
+#productGrid{margin-top:1rem}
+.product-card .card-title{font-size:0.98rem;margin-bottom:0.25rem;color:var(--dark-brown)}
+.product-card .card-text{font-size:0.82rem;color:var(--muted)}
+
+/* FOOTER */
+footer{border-top:1px solid rgba(107,79,58,0.04);color:var(--muted)}
+
+/* RESPONSIVE tweaks */
+@media (max-width:768px){
+  .hero{padding:3rem 1rem}
+  .product-card img{height:200px}
+  .deal-card img{height:200px}
+}

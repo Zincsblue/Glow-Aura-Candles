@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout — Glow Aura Candles</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assetsstyles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light-brown shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Glow Aura</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="collection.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h1 class="mb-4">Checkout</h1>
+
+    <div class="row">
+      <div class="col-lg-7">
+        <div id="checkoutItems" class="list-group mb-4">
+          <!-- Items will be injected here -->
+        </div>
+
+        <div class="card p-3 mb-4">
+          <h5 class="mb-3">Shipping Details</h5>
+          <form id="checkoutForm">
+            <div class="mb-3">
+              <label class="form-label">Full name</label>
+              <input type="text" id="shipName" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" id="shipEmail" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Address</label>
+              <input type="text" id="shipAddress" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Phone</label>
+              <input type="tel" id="shipPhone" class="form-control" required>
+            </div>
+          </form>
+        </div>
+
+        <button id="placeOrderBtn" class="btn btn-primary btn-lg">Place Order (Demo)</button>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card p-3">
+          <h5 class="mb-3">Order Summary</h5>
+          <div class="d-flex justify-content-between">
+            <div>Subtotal</div>
+            <div id="summarySubtotal">PKR 0</div>
+          </div>
+          <div class="d-flex justify-content-between mt-2">
+            <div>Shipping</div>
+            <div id="summaryShipping">PKR 200</div>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between fw-bold">
+            <div>Total</div>
+            <div id="summaryTotal">PKR 0</div>
+          </div>
+          <p class="text-muted small mt-3">Note: This is a demo checkout. For real payments integrate a payment gateway (Stripe, PayFast, etc.).</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-light-brown text-center py-4">
+    <p class="mb-0 text-muted">© 2025 Glow Aura Candles — All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assetsproducts.js"></script>
+  <script src="assetsscript.js"></script>
+</body>
+</html>
